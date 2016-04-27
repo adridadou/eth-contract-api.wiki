@@ -1,0 +1,18 @@
+The project being very young, there is no released version yet. 
+
+So if you want to use it, you will need to clone this project and install it locally.
+
+You will also need EthereumJ, so for any question or issue regarding this library, go to their project github page [EthereumJ](github.com/ethereum/ethereumj)
+
+To start using it in your code, you need to use one of the EthereumFacadeProvider.
+There are 3 available:
+- Main network
+- Morden network (official test network)
+- Testnet (ether.camp test network)
+
+In order to create an Ethereum instance, you need to give it your identity. This is an ECKey. 
+If you are connecting to Morden or the Main network and you have created your account with Mist, you can use the Keystore reader. A helper function exists in the EthereumFacade. 
+All you need to give is the account id (look in your keystore folder to know the actual name) and the passphrase.
+
+A good example is the test class TestnetConnectionTest
+
