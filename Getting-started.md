@@ -1,6 +1,18 @@
-The project being very young, there is no released version yet. 
+To use the project in maven, first add the repository
 
-So if you want to use it, you will need to clone this project and install it locally.
+<repository>
+            <id>bintray-eth-contract-api</id>
+            <name>Repository from Bintray for ETH contract API</name>
+            <url>http://dl.bintray.com/cubefriendly/maven/eth-contract-api</url>
+</repository>
+
+and then you can add the dependency
+
+<dependency>
+    <groupId>org.adridadou</groupId>
+    <artifactId>eth-contract-api</artifactId>
+    <version>0.2</version>
+</dependency>
 
 You will also need EthereumJ, so for any question or issue regarding this library, go to their project github page [EthereumJ](github.com/ethereum/ethereumj)
 
