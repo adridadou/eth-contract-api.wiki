@@ -17,4 +17,4 @@ Then we can do basically two things with your new facade:
 For now, the rule is the following, if a method returns nothing (void), then it is seen as a call that needs a transaction.
 If it has a return type, then it will do a callConstantFunction that does not create any transaction
 
-Type mapping# 
+# Type mapping
