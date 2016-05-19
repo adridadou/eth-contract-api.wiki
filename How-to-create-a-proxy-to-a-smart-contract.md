@@ -10,3 +10,9 @@ The idea is to make it easier to get your key and create your ethereum network c
 For example, for Morden and Main net, the function getKey will take your keystore file name as id and the password.
 But for Ether.camp testnet, you only have to give an id for the private key, no password is needed (it will be ignored)
 
+Then we can do basically two things with your new facade:
+* publish a new smart contract by calling publishContract and the source as a parameter
+* map an existing smart contract by calling createContractProxy(String contractSource, EthAddress address, Class<> smartContractInterface)
+
+For now, the rule is the following, if a method returns nothing (void), then it is seen as a call that needs a transaction.
+If it has a return type, then it will do a callConstantFunction that does not create any transaction
