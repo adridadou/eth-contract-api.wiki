@@ -1,18 +1,17 @@
 To use the project in maven, first add the repository
 
-<repository>
-            <id>bintray-eth-contract-api</id>
-            <name>Repository from Bintray for ETH contract API</name>
-            <url>http://dl.bintray.com/cubefriendly/maven/eth-contract-api</url>
-</repository>
+         <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
 
 and then you can add the dependency
 
-<dependency>
-    <groupId>org.adridadou</groupId>
-    <artifactId>eth-contract-api</artifactId>
-    <version>0.2</version>
-</dependency>
+         <dependency>
+	    <groupId>com.github.adridadou</groupId>
+	    <artifactId>eth-contract-api</artifactId>
+	    <version>eth-contract-api-0.5</version>
+	</dependency>
 
 You will also need EthereumJ, so for any question or issue regarding this library, go to their project github page [EthereumJ](github.com/ethereum/ethereumj)
 
