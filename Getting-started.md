@@ -1,8 +1,8 @@
 To use the project in maven, first add the repository
 
          <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
+            <id>bintray</id>
+            <url>https://dl.bintray.com/cubefriendly/maven/</url>
         </repository>
 
 and then you can add the dependency
@@ -10,7 +10,7 @@ and then you can add the dependency
          <dependency>
 	    <groupId>com.github.adridadou</groupId>
 	    <artifactId>eth-contract-api</artifactId>
-	    <version>eth-contract-api-0.5</version>
+	    <version>0.5</version>
 	</dependency>
 
 You will also need EthereumJ, so for any question or issue regarding this library, go to their project github page [EthereumJ](github.com/ethereum/ethereumj)
