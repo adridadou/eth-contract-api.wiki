@@ -25,5 +25,5 @@ In order to create an Ethereum instance, you need to give it your identity. This
 If you are connecting to Morden or the Main network and you have created your account with Mist, you can use the Keystore reader. A helper function exists in the EthereumFacade. 
 All you need to give is the account id (look in your keystore folder to know the actual name) and the passphrase.
 
-A good example is the test class TestnetConnectionTest
+A good example is the test class [TestConnectionTest](https://github.com/adridadou/eth-contract-api/blob/develop/src/test/java/org/adridadou/TestnetConnectionTest.java)
 
