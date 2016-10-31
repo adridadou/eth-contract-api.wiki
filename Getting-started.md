@@ -10,7 +10,7 @@ and then you can add the dependency
          <dependency>
 	    <groupId>com.github.adridadou</groupId>
 	    <artifactId>eth-contract-api</artifactId>
-	    <version>0.5</version>
+	    <version>0.8</version>
 	</dependency>
 
 You will also need EthereumJ, so for any question or issue regarding this library, go to their project github page [EthereumJ](github.com/ethereum/ethereumj)
