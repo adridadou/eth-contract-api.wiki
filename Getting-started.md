@@ -8,7 +8,7 @@ To use the project in maven, first add the repository
 and then you can add the dependency
 
          <dependency>
-	    <groupId>com.github.adridadou</groupId>
+	    <groupId>org.adridadou</groupId>
 	    <artifactId>eth-contract-api</artifactId>
 	    <version>0.8</version>
 	</dependency>
